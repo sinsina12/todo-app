@@ -1,0 +1,158 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #75a9e2, #a6bfd9);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 75px 20px;
+}
+
+.task-card {
+  width: 460px;
+  max-width: 100%;
+  min-height: 270px;
+  background: #f5f3df;
+  padding: 38px 32px;
+  border-radius: 22px;
+  box-shadow: 0 12px 30px rgba(35, 65, 95, 0.12);
+}
+
+.task-card h1 {
+  color: #30343b;
+  font-size: 29px;
+  margin-bottom: 12px;
+}
+
+.task-status {
+  color: #77776f;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.task-form {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px 12px;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 15px;
+  color: #333;
+}
+
+.task-form input::placeholder {
+  color: #77776f;
+}
+
+.add-button {
+  background: #65b4d5;
+  color: white;
+  border: none;
+  border-radius: 14px;
+  padding: 17px 23px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-button:hover {
+  background: #429fc5;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 8px;
+  border-radius: 8px;
+}
+
+.task-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #353535;
+  font-size: 16px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.task-label input {
+  width: 16px;
+  height: 16px;
+  accent-color: #64b69a;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.delete-button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  opacity: 0.55;
+  padding: 5px;
+}
+
+.delete-button:hover {
+  opacity: 1;
+}
+
+.empty-message {
+  color: #77776f;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 14px;
+}
+
+.error-message {
+  color: #c0392b;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+@media (max-width: 500px) {
+  .app-container {
+    padding: 40px 15px;
+  }
+
+  .task-card {
+    padding: 28px 20px;
+  }
+
+  .task-card h1 {
+    font-size: 25px;
+  }
+}
+
